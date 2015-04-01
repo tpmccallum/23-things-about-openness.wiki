@@ -2,6 +2,8 @@ The purpose of this file is to enable a collaborative conversation about choosin
 
 ##Thing 1: Undecided 
 
+![](http://upload.wikimedia.org/wikipedia/commons/b/b2/Marmolada_Sunset.jpg)
+
 ##Suggested ideas so far
 ##The Nature of Openness as a Fundamental Condition
 ### Description
