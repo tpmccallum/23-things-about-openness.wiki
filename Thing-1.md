@@ -1,8 +1,8 @@
-The purpose of this file is to enable a collaborative conversation about chosing the first of our 23 things about openness.
+The purpose of this file is to enable a collaborative conversation about choosing the first of our 23 things about openness.
 
 ##Thing 1: Undecided 
 
-#Ideas
+##Suggested ideas so far
 ##The Nature of Openness as a Fundamental Condition
 ### Description
 Although openness might be an inherent good, it is difficult to quantify and monetize.  That is, it is difficult to sell the notion on economic grounds at universities. After all, we have a long tradition of having a large and talented community of scholars whose principal activates include gathering, integrating, creating, and sharing knowledge artifacts (course materials). We have historically shared and used liberally within the community and as long as each scholar, teacher, student, and researcher appropriately attributes the work of others, there is little problem with using content for educational purposes. Yes, the publishers might have a different perspective, but once again, discovery and enforcement of legal breaches that are culturally acceptable are difficult. 
