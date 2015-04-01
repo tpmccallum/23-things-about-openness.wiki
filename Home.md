@@ -1,6 +1,6 @@
 Welcome,
 
-If you have a question which you would like to flesh out please [create an issue](https://help.github.com/articles/creating-an-issue/) to express your question. We will see it and respond shortly.
+If you have a question which you would like to flesh out please [create an issue](https://github.com/tpmccallum/23-things-about-openness/issues) to express your question. We will see it and respond shortly.
 
 [Editing a document](https://help.github.com/articles/editing-files-in-your-repository/) is easy, you are welcome to edit any file by [clicking here](https://github.com/tpmccallum/23-things-about-openness).
 
